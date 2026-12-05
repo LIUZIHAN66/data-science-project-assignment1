@@ -1,0 +1,53 @@
+{
+  "sales": 21613,
+  "date_range": [
+    "2014-05-02",
+    "2015-05-27"
+  ],
+  "train_sales": 18371,
+  "test_sales": 3242,
+  "models": [
+    {
+      "model": "Living area only",
+      "test_r2": 0.4910058627910614,
+      "test_mae_usd": 174798.7811309149
+    },
+    {
+      "model": "Linear ridge",
+      "test_r2": 0.6478838150506464,
+      "test_mae_usd": 135856.86638052863
+    },
+    {
+      "model": "Quadratic ridge",
+      "test_r2": 0.7117274529884581,
+      "test_mae_usd": 118490.11509766283
+    }
+  ],
+  "living_area_groups": [
+    {
+      "living_area_sq_ft": "Under 1,000",
+      "sale_count": 1421,
+      "median_price_usd": 285000.0
+    },
+    {
+      "living_area_sq_ft": "1,000–1,499",
+      "sale_count": 4797,
+      "median_price_usd": 340000.0
+    },
+    {
+      "living_area_sq_ft": "1,500–1,999",
+      "sale_count": 5391,
+      "median_price_usd": 409900.0
+    },
+    {
+      "living_area_sq_ft": "2,000–2,999",
+      "sale_count": 6882,
+      "median_price_usd": 540000.0
+    },
+    {
+      "living_area_sq_ft": "3,000 or more",
+      "sale_count": 3122,
+      "median_price_usd": 860000.0
+    }
+  ]
+}
